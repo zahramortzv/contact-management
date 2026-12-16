@@ -13,6 +13,7 @@ function App() {
                 <Route path="/dashboard" element={<DashboardPage />} />
                 <Route path="/contacts" element={<ContactsPage />} />
                 <Route path="/favorites" element={<FavoritesPage />} />
+                {/* <Route path="/settings" element={<SettingPage />} /> */}
                 {/* <Route path="/404" element={<NotFoundPahe />} /> */}
             </Route>
         </Routes>

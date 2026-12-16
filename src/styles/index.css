@@ -8,3 +8,11 @@
     --color-sage: #b7c9b1;
     --color-gold: #e9c878;
 }
+
+@theme {
+    --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
