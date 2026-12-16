@@ -1,0 +1,40 @@
+import { Languages } from "lucide-react";
+import { useTranslation } from "react-i18next";
+
+function LanguageSwitcher() {
+    const { i18n } = useTranslation();
+
+    const changeLanguage = (language) => {
+        i18n.changeLanguage(language);
+    };
+
+    return (
+        <div className="flex items-center gap-2 rounded-xl bg-[#F7F5FC] p-1">
+            <Languages size={17} className="ml-2 text-[#9993A8]" />
+
+            <button
+                onClick={() => changeLanguage("en")}
+                className={`rounded-lg px-3 py-2 text-xs font-bold transition ${
+                    i18n.language === "en"
+                        ? "bg-white text-[#8065EA] shadow-sm"
+                        : "text-[#77718A] hover:text-[#8065EA]"
+                }`}
+            >
+                EN
+            </button>
+
+            <button
+                onClick={() => changeLanguage("fa")}
+                className={`rounded-lg px-3 py-2 text-xs font-bold transition ${
+                    i18n.language === "fa"
+                        ? "bg-white text-[#8065EA] shadow-sm"
+                        : "text-[#77718A] hover:text-[#8065EA]"
+                }`}
+            >
+                FA
+            </button>
+        </div>
+    );
+}
+
+export default LanguageSwitcher;

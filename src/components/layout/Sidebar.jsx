@@ -1,23 +1,19 @@
 import { NavLink } from "react-router-dom";
 import { LayoutDashboard, Users, Star, Settings, X } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 function Sidebar({ isOpen, onClose }) {
+    const { t } = useTranslation();
+    const isRTL = document.documentElement.dir === "rtl";
+
     const navItems = [
         {
-            title: "Dashboard",
+            title: t("common.dashboard"),
             path: "/dashboard",
             icon: LayoutDashboard,
         },
-        {
-            title: "Contacts",
-            path: "/contacts",
-            icon: Users,
-        },
-        {
-            title: "Favorites",
-            path: "/favorites",
-            icon: Star,
-        },
+        { title: t("common.contacts"), path: "/contacts", icon: Users },
+        { title: t("common.favorites"), path: "/favorites", icon: Star },
     ];
 
     const linkClass = ({ isActive }) =>
@@ -30,12 +26,20 @@ function Sidebar({ isOpen, onClose }) {
     return (
         <aside
             className={`
-                fixed inset-y-0 left-0 z-50 flex w-[270px]
-                flex-col border-r border-[#EDEAF4] bg-white
-                px-5 py-7 transition-transform duration-300
-                lg:sticky lg:top-0 lg:h-screen lg:translate-x-0
-                ${isOpen ? "translate-x-0" : "-translate-x-full"}
-            `}
+        fixed inset-y-0 z-50 flex w-[270px]
+        flex-col border-e border-[#EDEAF4] bg-white
+        px-5 py-7 transition-transform duration-300
+        lg:sticky lg:top-0 lg:h-screen lg:translate-x-0
+        ${
+            isRTL
+                ? isOpen
+                    ? "right-0 translate-x-0"
+                    : "right-0 translate-x-full"
+                : isOpen
+                  ? "left-0 translate-x-0"
+                  : "left-0 -translate-x-full"
+        }
+    `}
         >
             {/* Logo */}
             <div className="mb-12 flex items-center justify-between px-2">
@@ -55,7 +59,7 @@ function Sidebar({ isOpen, onClose }) {
             {/* Navigation */}
             <nav className="flex-1">
                 <p className="mb-4 px-4 text-[11px] font-bold uppercase tracking-[0.18em] text-[#AAA4BA]">
-                    Main Menu
+                    {t("common.mainMenu")}
                 </p>
 
                 <ul className="space-y-2">
@@ -78,26 +82,11 @@ function Sidebar({ isOpen, onClose }) {
                 </ul>
             </nav>
 
-            {/* Sidebar Bottom */}
-            <div className="rounded-2xl bg-[#F5F1FF] p-4">
-                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[#D9CBFF] text-[#8065EA]">
-                    <Star size={20} />
-                </div>
-
-                <p className="text-sm font-bold text-[#29243C]">
-                    Keep in touch!
-                </p>
-
-                <p className="mt-1 text-xs leading-5 text-[#77718A]">
-                    Organize your contacts and build better connections.
-                </p>
-            </div>
-
             {/* Settings */}
             <div className="mt-5 border-t border-[#EDEAF4] pt-5">
                 <NavLink to="/settings" onClick={onClose} className={linkClass}>
                     <Settings size={19} strokeWidth={2} />
-                    <span>Settings</span>
+                    <span>{t("common.settings")}</span>
                 </NavLink>
             </div>
         </aside>

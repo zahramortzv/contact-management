@@ -7,10 +7,12 @@ import {
     CartesianGrid,
     Tooltip,
 } from "recharts";
-
+import { useTranslation } from "react-i18next";
 import { monthlyActivity } from "../../data/mockData";
 
 function CustomTooltip({ active, payload, label }) {
+    const { t } = useTranslation();
+
     if (active && payload && payload.length) {
         return (
             <div className="rounded-2xl border border-[#EEEAF6] bg-white px-4 py-3 shadow-xl shadow-[#29243C]/10">
@@ -19,7 +21,7 @@ function CustomTooltip({ active, payload, label }) {
                 <p className="mt-1 text-lg font-extrabold text-[#8065EA]">
                     {payload[0].value}
                     <span className="ml-1 text-xs font-medium text-[#77718A]">
-                        New Contacts
+                        {t("dashboard.newContacts")}
                     </span>
                 </p>
             </div>
@@ -30,15 +32,16 @@ function CustomTooltip({ active, payload, label }) {
 }
 
 function ActivityChart() {
+    const { t } = useTranslation();
     return (
         <section className="rounded-3xl border border-[#EEEAF6] bg-white p-5 shadow-sm shadow-[#29243C]/[0.03] sm:p-6">
             <div className="mb-6">
                 <h2 className="text-lg font-extrabold text-[#29243C]">
-                    Contact Activity
+                    {t("dashboard.contactActivity")}
                 </h2>
 
                 <p className="mt-1 text-sm text-[#9993A8]">
-                    New contacts added over the last six months
+                    {t("dashboard.activityDescription")}
                 </p>
             </div>
 
@@ -77,6 +80,9 @@ function ActivityChart() {
 
                         <XAxis
                             dataKey="month"
+                            tickFormatter={(month) =>
+                                t(`dashboard.months.${month}`)
+                            }
                             axisLine={false}
                             tickLine={false}
                             tick={{ fill: "#9993A8", fontSize: 12 }}

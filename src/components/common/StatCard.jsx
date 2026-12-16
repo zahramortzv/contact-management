@@ -1,4 +1,5 @@
 import { Users, Heart, UserPlus, UsersRound, TrendingUp } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const iconMap = {
     users: Users,
@@ -33,7 +34,7 @@ const colorMap = {
 function StatCard({ stat }) {
     const Icon = iconMap[stat.icon];
     const colors = colorMap[stat.color];
-
+    const { t } = useTranslation();
     return (
         <article
             className={`rounded-3xl ${colors.background} p-5 transition duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-[#29243C]/5 sm:p-6`}
@@ -55,7 +56,7 @@ function StatCard({ stat }) {
 
             <div className="mt-6">
                 <p className="text-sm font-medium text-[#77718A]">
-                    {stat.title}
+                    {t(`dashboard.${stat.title}`)}
                 </p>
 
                 <h3 className="mt-1 text-3xl font-extrabold tracking-tight text-[#29243C]">
@@ -63,7 +64,7 @@ function StatCard({ stat }) {
                 </h3>
 
                 <p className="mt-2 text-xs text-[#898398]">
-                    {stat.description}
+                    {t(`dashboard.${stat.description}`)}
                 </p>
             </div>
         </article>

@@ -1,42 +1,41 @@
 export const dashboardStats = [
     {
         id: 1,
-        title: "Total Contacts",
+        title: "totalContacts",
         value: 248,
         change: "+12%",
-        description: "Compared to last month",
+        description: "comparedToLastMonth",
         color: "purple",
         icon: "users",
     },
     {
         id: 2,
-        title: "Favorites",
+        title: "favorites",
         value: 36,
         change: "+8%",
-        description: "Your favorite people",
+        description: "favoritePeople",
         color: "pink",
         icon: "heart",
     },
     {
         id: 3,
-        title: "New Contacts",
+        title: "newContacts",
         value: 18,
         change: "+15%",
-        description: "Added this month",
+        description: "addedThisMonth",
         color: "green",
         icon: "user-plus",
     },
     {
         id: 4,
-        title: "Groups",
+        title: "groups",
         value: 12,
         change: "+3%",
-        description: "Organized groups",
+        description: "organizedGroups",
         color: "yellow",
         icon: "users-round",
     },
 ];
-
 export const recentContacts = [
     {
         id: 1,
@@ -73,10 +72,10 @@ export const recentContacts = [
 ];
 
 export const monthlyActivity = [
-    { month: "Jan", contacts: 12 },
-    { month: "Feb", contacts: 18 },
-    { month: "Mar", contacts: 15 },
-    { month: "Apr", contacts: 25 },
-    { month: "May", contacts: 22 },
-    { month: "Jun", contacts: 32 },
+    { month: "jan", contacts: 12 },
+    { month: "feb", contacts: 18 },
+    { month: "mar", contacts: 15 },
+    { month: "apr", contacts: 25 },
+    { month: "may", contacts: 22 },
+    { month: "jun", contacts: 32 },
 ];

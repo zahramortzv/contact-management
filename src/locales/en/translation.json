@@ -1,0 +1,56 @@
+{
+    "common": {
+        "dashboard": "Dashboard",
+        "contacts": "Contacts",
+        "favorites": "Favorites",
+        "settings": "Settings",
+        "administrator": "Administrator",
+        "search": "Search contacts...",
+        "language": "Language",
+        "mainMenu": "Main Menu",
+        "welcome": "Welcome back, {{name}}!",
+        "description": "Manage your contacts, track activity, and keep your contact database organized.",
+        "adminPanel": "ADMINISTRATION PANEL",
+        "addContact": "Add New Contact",
+        "comparedToLastMonth": "Compared to last month",
+        "favoritePeople": "Your favorite people",
+        "addedThisMonth": "Added this month",
+        "organizedGroups": "Organized groups",
+        "months": {
+            "jan": "Jan",
+            "feb": "Feb",
+            "mar": "Mar",
+            "apr": "Apr",
+            "may": "May",
+            "jun": "Jun"
+        },
+        "recentContactsDescription": "Recently added contacts to your database",
+        "newCount": "{{count}} New",
+        "viewAll": "View all contacts",
+        "showingRecentContacts": "Showing {{count}} recent contacts",
+        "updatedRecently": "Updated recently",
+        "categories": {
+            "Work": "Work",
+            "Personal": "Personal",
+            "Family": "Family"
+        }
+    },
+    "dashboard": {
+        "welcome": "Welcome back, {{name}}!",
+        "description": "Manage your contacts, track activity, and keep your contact database organized.",
+        "totalContacts": "Total Contacts",
+        "favorites": "Favorites",
+        "newContacts": "New Contacts",
+        "groups": "Groups",
+        "contactActivity": "Contact Activity",
+        "recentContacts": "Recent Contacts",
+        "viewAll": "View all contacts",
+        "activityDescription": "New contacts added over the last six months"
+    },
+    "header": {
+        "dashboardDescription": "Welcome back! Here's your overview.",
+        "contactsDescription": "Manage all your connections in one place.",
+        "favoritesDescription": "Your most important connections.",
+        "settingsDescription": "Manage your preferences."
+    }
+}

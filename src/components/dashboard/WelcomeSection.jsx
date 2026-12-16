@@ -1,6 +1,8 @@
 import { Plus, Sparkles } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 function WelcomeSection() {
+    const { t } = useTranslation();
     return (
         <section className="relative overflow-hidden rounded-3xl bg-[#8065EA] p-6 text-white sm:p-8">
             {/* Decorative circles */}
@@ -11,22 +13,21 @@ function WelcomeSection() {
                 <div>
                     <div className="mb-3 flex items-center gap-2 text-sm font-medium text-white/80">
                         <Sparkles size={17} />
-                        Your personal contact space
+                        {t("dashboard.adminPanel")}
                     </div>
 
                     <h2 className="text-2xl font-extrabold sm:text-3xl">
-                        Hey, Alex! 👋
+                        {t("dashboard.welcome", { name: "..." })}
                     </h2>
 
                     <p className="mt-2 max-w-md text-sm leading-6 text-white/75">
-                        Keep your connections close and your relationships
-                        growing. Here's what's happening with your contacts.
+                        {t("dashboard.description")}
                     </p>
                 </div>
 
                 <button className="flex w-fit items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-[#8065EA] shadow-lg transition hover:-translate-y-1 hover:shadow-xl">
                     <Plus size={18} />
-                    Add New Contact
+                    {t("dashboard.addContact")}
                 </button>
             </div>
         </section>

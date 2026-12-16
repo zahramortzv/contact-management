@@ -7,10 +7,11 @@
     --color-lilac: #d9c5e8;
     --color-sage: #b7c9b1;
     --color-gold: #e9c878;
+    --font-sans: "Plus Jakarta Sans", sans-serif;
 }
 
-@theme {
-    --font-sans: "Plus Jakarta Sans", sans-serif;
+html[lang="fa"] body {
+    font-family: "Vazirmatn", sans-serif;
 }
 
 body {

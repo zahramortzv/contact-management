@@ -1,0 +1,53 @@
+{
+    "common": {
+        "dashboard": "داشبورد",
+        "contacts": "مخاطبین",
+        "favorites": "علاقه‌مندی‌ها",
+        "settings": "تنظیمات",
+        "administrator": "مدیر سیستم",
+        "search": "جستجوی مخاطبین...",
+        "language": "زبان",
+        "mainMenu": "منوی اصلی"
+    },
+    "dashboard": {
+        "welcome": "{{name}}، خوش آمدی!",
+        "description": "مخاطبین خود را مدیریت کنید و اطلاعات آن‌ها را سازمان‌دهی کنید.",
+        "totalContacts": "کل مخاطبین",
+        "favorites": "علاقه‌مندی‌ها",
+        "newContacts": "مخاطبین جدید",
+        "groups": "گروه‌ها",
+        "contactActivity": "فعالیت مخاطبین",
+        "recentContacts": "مخاطبین اخیر",
+        "viewAll": "مشاهده همه مخاطبین",
+        "activityDescription": "مخاطبین جدید اضافه‌شده در شش ماه گذشته",
+        "addContact": "افزودن مخاطب جدید",
+        "comparedToLastMonth": "در مقایسه با ماه گذشته",
+        "favoritePeople": "مخاطبین مورد علاقه شما",
+        "addedThisMonth": "اضافه‌شده در این ماه",
+        "organizedGroups": "گروه‌های سازمان‌دهی‌شده",
+        "months": {
+            "jan": "فروردین",
+            "feb": "اردیبهشت",
+            "mar": "خرداد",
+            "apr": "تیر",
+            "may": "مرداد",
+            "jun": "شهریور"
+        },
+        "recentContactsDescription": "مخاطبینی که اخیراً به فهرست شما اضافه شده‌اند",
+        "newCount": "{{count}} مخاطب جدید",
+        "viewAll": "مشاهده همه مخاطبین",
+        "showingRecentContacts": "نمایش {{count}} مخاطب اخیر",
+        "updatedRecently": "به‌روزرسانی اخیر",
+        "categories": {
+            "Work": "کاری",
+            "Personal": "شخصی",
+            "Family": "خانوادگی"
+        }
+    },
+    "header": {
+        "dashboardDescription": "خوش آمدید! اینجا نمای کلی اطلاعات شماست.",
+        "contactsDescription": "تمام مخاطبین خود را در یک مکان مدیریت کنید.",
+        "favoritesDescription": "مخاطبین مهم و مورد علاقه شما.",
+        "settingsDescription": "تنظیمات و ترجیحات خود را مدیریت کنید."
+    }
+}

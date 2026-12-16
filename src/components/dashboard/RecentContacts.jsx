@@ -1,5 +1,6 @@
 import { ArrowUpRight, Mail, Phone, Users } from "lucide-react";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { recentContacts } from "../../data/mockData";
 
 const categoryStyles = {
@@ -9,6 +10,8 @@ const categoryStyles = {
 };
 
 function RecentContacts() {
+    const { t } = useTranslation();
+
     return (
         <section className="overflow-hidden rounded-3xl border border-[#EEEAF6] bg-white shadow-sm shadow-[#29243C]/[0.03]">
             {/* Section Header */}
@@ -16,16 +19,18 @@ function RecentContacts() {
                 <div>
                     <div className="flex items-center gap-2">
                         <h2 className="text-lg font-extrabold text-[#29243C]">
-                            Recent Contacts
+                            {t("dashboard.recentContacts")}
                         </h2>
 
                         <span className="rounded-full bg-[#F1EDFF] px-2.5 py-1 text-[11px] font-bold text-[#8065EA]">
-                            {recentContacts.length} New
+                            {t("dashboard.newCount", {
+                                count: recentContacts.length,
+                            })}
                         </span>
                     </div>
 
                     <p className="mt-1 text-sm text-[#9993A8]">
-                        Recently added contacts to your database
+                        {t("dashboard.recentContactsDescription")}
                     </p>
                 </div>
 
@@ -33,7 +38,7 @@ function RecentContacts() {
                     to="/contacts"
                     className="flex w-fit items-center gap-1 text-sm font-bold text-[#8065EA] transition-all hover:gap-2"
                 >
-                    View all contacts
+                    {t("dashboard.viewAll")}
                     <ArrowUpRight size={17} />
                 </Link>
             </div>
@@ -79,15 +84,6 @@ function RecentContacts() {
                                 <Phone size={14} className="shrink-0" />
                                 <span>{contact.phone}</span>
                             </div>
-
-                            <span
-                                className={`rounded-full px-3 py-1.5 text-[11px] font-bold ${
-                                    categoryStyles[contact.category] ??
-                                    "bg-[#F2F1F5] text-[#77718A]"
-                                }`}
-                            >
-                                {contact.category}
-                            </span>
                         </div>
                     </article>
                 ))}
@@ -97,11 +93,15 @@ function RecentContacts() {
             <div className="flex items-center justify-between border-t border-[#F1EEF7] bg-[#FCFBFE] px-5 py-4 sm:px-6">
                 <div className="flex items-center gap-2 text-xs text-[#9993A8]">
                     <Users size={15} />
-                    <span>Showing {recentContacts.length} recent contacts</span>
+                    <span>
+                        {t("dashboard.showingRecentContacts", {
+                            count: recentContacts.length,
+                        })}
+                    </span>
                 </div>
 
                 <span className="text-xs font-semibold text-[#B0AABD]">
-                    Updated recently
+                    {t("dashboard.updatedRecently")}
                 </span>
             </div>
         </section>

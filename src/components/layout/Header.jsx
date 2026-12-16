@@ -1,25 +1,30 @@
 import { useLocation } from "react-router-dom";
 import { Search, Bell, ChevronDown, Menu } from "lucide-react";
+import LanguageSwitcher from "../common/LanguageSwitcher";
+import { useTranslation } from "react-i18next";
 
 function Header({ onMenuClick }) {
+    const { t, i18n } = useTranslation();
     const location = useLocation();
+
+    const isPersian = i18n.language === "fa";
 
     const pageInfo = {
         "/dashboard": {
-            title: "Dashboard",
-            description: "Welcome back! Here's your overview.",
+            title: t("common.dashboard"),
+            description: t("header.dashboardDescription"),
         },
         "/contacts": {
-            title: "Contacts",
-            description: "Manage all your connections in one place.",
+            title: t("common.contacts"),
+            description: t("header.contactsDescription"),
         },
         "/favorites": {
-            title: "Favorites",
-            description: "Your most important connections.",
+            title: t("common.favorites"),
+            description: t("header.favoritesDescription"),
         },
         "/settings": {
-            title: "Settings",
-            description: "Manage your preferences.",
+            title: t("common.settings"),
+            description: t("header.settingsDescription"),
         },
     };
 
@@ -54,16 +59,19 @@ function Header({ onMenuClick }) {
 
                 {/* Actions */}
                 <div className="flex shrink-0 items-center gap-2 sm:gap-4">
-                    {/* Search */}
+                    {/* Desktop Search */}
                     <div className="hidden items-center gap-2 rounded-xl bg-[#F7F5FC] px-3 py-2.5 sm:flex lg:w-56">
                         <Search size={18} className="shrink-0 text-[#9993A8]" />
 
                         <input
                             type="text"
-                            placeholder="Search contacts..."
-                            className="w-full min-w-0 bg-transparent text-sm text-[#29243C] outline-none placeholder:text-[#AAA4BA]"
+                            dir={isPersian ? "rtl" : "ltr"}
+                            placeholder={t("common.search")}
+                            className="w-full min-w-0 bg-transparent text-start text-sm text-[#29243C] outline-none placeholder:text-[#AAA4BA]"
                         />
                     </div>
+
+                    <LanguageSwitcher />
 
                     {/* Notification */}
                     <button
@@ -72,7 +80,7 @@ function Header({ onMenuClick }) {
                     >
                         <Bell size={19} />
 
-                        <span className="absolute right-2 top-2 h-2 w-2 rounded-full border-2 border-white bg-[#FF8066]" />
+                        <span className="absolute end-2 top-2 h-2 w-2 rounded-full border-2 border-white bg-[#FF8066]" />
                     </button>
 
                     {/* Profile */}
@@ -83,12 +91,12 @@ function Header({ onMenuClick }) {
                             className="h-9 w-9 rounded-full object-cover ring-2 ring-[#EDE6FF] sm:h-10 sm:w-10"
                         />
 
-                        <div className="hidden text-left sm:block">
+                        <div className="hidden text-start sm:block">
                             <p className="text-sm font-bold text-[#29243C]">
                                 Alex Morgan
                             </p>
                             <p className="text-xs text-[#9993A8]">
-                                Administrator
+                                {t("common.administrator")}
                             </p>
                         </div>
 
@@ -102,12 +110,13 @@ function Header({ onMenuClick }) {
 
             {/* Mobile Search */}
             <div className="mt-4 flex items-center gap-2 rounded-xl bg-[#F7F5FC] px-3 py-3 sm:hidden">
-                <Search size={18} className="text-[#9993A8]" />
+                <Search size={18} className="shrink-0 text-[#9993A8]" />
 
                 <input
                     type="text"
-                    placeholder="Search contacts..."
-                    className="w-full bg-transparent text-sm text-[#29243C] outline-none placeholder:text-[#AAA4BA]"
+                    dir={isPersian ? "rtl" : "ltr"}
+                    placeholder={t("common.search")}
+                    className="w-full bg-transparent text-start text-sm text-[#29243C] outline-none placeholder:text-[#AAA4BA]"
                 />
             </div>
         </header>
