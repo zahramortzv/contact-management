@@ -1,9 +1,14 @@
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { UserRound, Palette, Languages, ShieldCheck } from "lucide-react";
+import ProfileSettings from "../components/setting/ProfileSettings";
+import AppearanceSettings from "../components/setting/AppearanceSettings";
+import LanguageSettings from "../components/setting/LanguageSettings";
+import AccountSettings from "../components/setting/AccountSettings";
 
 function SettingsPage() {
     const { t } = useTranslation();
-
+    const [activeSection, setActiveSection] = useState("profile");
     const sections = [
         {
             id: "profile",
@@ -52,9 +57,14 @@ function SettingsPage() {
                     const Icon = section.icon;
 
                     return (
-                        <div
+                        <button
                             key={section.id}
-                            className="rounded-2xl border border-[#EEEAF6] bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg hover:shadow-[#29243C]/5"
+                            onClick={() => setActiveSection(section.id)}
+                            className={`rounded-2xl border p-6 text-left transition hover:-translate-y-1 hover:shadow-lg ${
+                                activeSection === section.id
+                                    ? "border-[#C77996] bg-[#F8E9EF]"
+                                    : "border-[#EEEAF6] bg-white"
+                            }`}
                         >
                             <div
                                 className={`mb-4 flex h-12 w-12 items-center justify-center rounded-xl ${section.color}`}
@@ -69,9 +79,15 @@ function SettingsPage() {
                             <p className="mt-2 text-sm leading-6 text-[#9993A8]">
                                 {section.description}
                             </p>
-                        </div>
+                        </button>
                     );
                 })}
+            </div>
+            <div className="mt-6">
+                {activeSection === "profile" && <ProfileSettings />}
+                {activeSection === "appearance" && <AppearanceSettings />}
+                {activeSection === "language" && <LanguageSettings />}
+                {activeSection === "account" && <AccountSettings />}
             </div>
         </div>
     );

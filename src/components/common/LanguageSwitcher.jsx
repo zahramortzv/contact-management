@@ -9,7 +9,7 @@ function LanguageSwitcher() {
     };
 
     return (
-        <div className="flex items-center gap-2 rounded-xl bg-[#F7F5FC] p-1">
+        <div className="flex w-fit items-center gap-2 rounded-xl bg-[#F7F5FC] p-1">
             <Languages size={17} className="ml-2 text-[#9993A8]" />
 
             <button

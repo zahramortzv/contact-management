@@ -92,6 +92,11 @@
         "language": "Language",
         "languageDescription": "Choose your preferred application language.",
         "account": "Account",
-        "accountDescription": "Manage your account and security preferences."
+        "accountDescription": "Manage your account and security preferences.",
+        "fullName": "Full Name",
+        "email": "Email Address",
+        "jobTitle": "Job Title",
+        "saveChanges": "Save Changes",
+        "profileSaved": "Profile updated successfully!"
     }
 }
