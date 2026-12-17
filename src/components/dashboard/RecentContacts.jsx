@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { recentContacts } from "../../data/mockData";
 
 const categoryStyles = {
-    Work: "bg-[#EEE9FF] text-[#8065EA]",
+    Work: "bg-[#EEE9FF] text-[#A95778]",
     Personal: "bg-[#FFE9E2] text-[#EF806C]",
     Family: "bg-[#E1F5E9] text-[#419B70]",
 };
@@ -22,7 +22,7 @@ function RecentContacts() {
                             {t("dashboard.recentContacts")}
                         </h2>
 
-                        <span className="rounded-full bg-[#F1EDFF] px-2.5 py-1 text-[11px] font-bold text-[#8065EA]">
+                        <span className="rounded-full bg-[#F1EDFF] px-2.5 py-1 text-[11px] font-bold text-[#A95778]">
                             {t("dashboard.newCount", {
                                 count: recentContacts.length,
                             })}
@@ -36,7 +36,7 @@ function RecentContacts() {
 
                 <Link
                     to="/contacts"
-                    className="flex w-fit items-center gap-1 text-sm font-bold text-[#8065EA] transition-all hover:gap-2"
+                    className="flex w-fit items-center gap-1 text-sm font-bold text-[#A95778] transition-all hover:gap-2"
                 >
                     {t("dashboard.viewAll")}
                     <ArrowUpRight size={17} />
@@ -65,7 +65,7 @@ function RecentContacts() {
                             </div>
 
                             <div className="min-w-0">
-                                <h3 className="truncate text-sm font-bold text-[#29243C] transition-colors group-hover:text-[#8065EA]">
+                                <h3 className="truncate text-sm font-bold text-[#29243C] transition-colors group-hover:text-[#A95778]">
                                     {contact.name}
                                 </h3>
 

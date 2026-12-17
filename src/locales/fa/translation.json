@@ -11,6 +11,7 @@
     },
     "dashboard": {
         "welcome": "{{name}}، خوش آمدی!",
+        "adminPanel": "پنل مدیریتی",
         "description": "مخاطبین خود را مدیریت کنید و اطلاعات آن‌ها را سازمان‌دهی کنید.",
         "totalContacts": "کل مخاطبین",
         "favorites": "علاقه‌مندی‌ها",
@@ -25,6 +26,8 @@
         "favoritePeople": "مخاطبین مورد علاقه شما",
         "addedThisMonth": "اضافه‌شده در این ماه",
         "organizedGroups": "گروه‌های سازمان‌دهی‌شده",
+        "showingRecentContacts": "نمایش {{count}} مخاطب اخیر",
+        "updatedRecently": "به‌روزرسانی اخیر",
         "months": {
             "jan": "فروردین",
             "feb": "اردیبهشت",
@@ -35,9 +38,6 @@
         },
         "recentContactsDescription": "مخاطبینی که اخیراً به فهرست شما اضافه شده‌اند",
         "newCount": "{{count}} مخاطب جدید",
-        "viewAll": "مشاهده همه مخاطبین",
-        "showingRecentContacts": "نمایش {{count}} مخاطب اخیر",
-        "updatedRecently": "به‌روزرسانی اخیر",
         "categories": {
             "Work": "کاری",
             "Personal": "شخصی",
@@ -49,5 +49,46 @@
         "contactsDescription": "تمام مخاطبین خود را در یک مکان مدیریت کنید.",
         "favoritesDescription": "مخاطبین مهم و مورد علاقه شما.",
         "settingsDescription": "تنظیمات و ترجیحات خود را مدیریت کنید."
+    },
+    "contacts": {
+        "title": "همه مخاطبین",
+        "description": "تمام مخاطبین خود را در یک مکان مدیریت و سازمان‌دهی کنید.",
+        "addContact": "افزودن مخاطب",
+        "search": "جست‌وجو بر اساس نام، ایمیل یا شماره تلفن...",
+        "allCategories": "همه دسته‌بندی‌ها",
+        "categories": {
+            "Work": "کاری",
+            "Personal": "شخصی",
+            "Family": "خانوادگی"
+        },
+        "table": {
+            "contact": "مخاطب",
+            "email": "ایمیل",
+            "phone": "شماره تلفن",
+            "category": "دسته‌بندی",
+            "actions": "عملیات"
+        },
+        "noContacts": "مخاطبی پیدا نشد.",
+        "toggleFavorite": "تغییر وضعیت علاقه‌مندی",
+        "edit": "ویرایش",
+        "delete": "حذف",
+        "showingContacts": "{{count}} مخاطب پیدا شد"
+    },
+    "favorites": {
+        "title": "مخاطبین مورد علاقه",
+        "description": "مهم‌ترین مخاطبین شما در یک مکان.",
+        "count": "{{count}} مخاطب مورد علاقه"
+    },
+    "settings": {
+        "title": "تنظیمات",
+        "description": "تنظیمات حساب کاربری و ترجیحات خود را مدیریت کنید.",
+        "profile": "تنظیمات پروفایل",
+        "profileDescription": "اطلاعات شخصی و جزئیات پروفایل خود را مدیریت کنید.",
+        "appearance": "ظاهر برنامه",
+        "appearanceDescription": "ظاهر و رنگ‌بندی Contactly را شخصی‌سازی کنید.",
+        "language": "زبان",
+        "languageDescription": "زبان مورد نظر خود را برای برنامه انتخاب کنید.",
+        "account": "حساب کاربری",
+        "accountDescription": "تنظیمات حساب کاربری و امنیت را مدیریت کنید."
     }
 }

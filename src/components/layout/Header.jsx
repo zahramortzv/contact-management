@@ -40,7 +40,7 @@ function Header({ onMenuClick }) {
                 <div className="flex min-w-0 items-center gap-3">
                     <button
                         onClick={onMenuClick}
-                        className="rounded-xl bg-[#F5F2FC] p-2.5 text-[#8065EA] transition hover:bg-[#EDE6FF] lg:hidden"
+                        className="rounded-xl bg-[#F5F2FC] p-2.5 text-[#A95778] transition hover:bg-[#EDE6FF] lg:hidden"
                         aria-label="Open menu"
                     >
                         <Menu size={21} />
@@ -75,7 +75,7 @@ function Header({ onMenuClick }) {
 
                     {/* Notification */}
                     <button
-                        className="relative rounded-xl bg-[#F7F5FC] p-2.5 text-[#77718A] transition hover:bg-[#F1EDFF] hover:text-[#8065EA]"
+                        className="relative rounded-xl bg-[#F7F5FC] p-2.5 text-[#77718A] transition hover:bg-[#F1EDFF] hover:text-[#A95778]"
                         aria-label="Notifications"
                     >
                         <Bell size={19} />

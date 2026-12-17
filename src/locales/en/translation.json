@@ -10,25 +10,8 @@
         "mainMenu": "Main Menu",
         "welcome": "Welcome back, {{name}}!",
         "description": "Manage your contacts, track activity, and keep your contact database organized.",
-        "adminPanel": "ADMINISTRATION PANEL",
-        "addContact": "Add New Contact",
-        "comparedToLastMonth": "Compared to last month",
-        "favoritePeople": "Your favorite people",
-        "addedThisMonth": "Added this month",
-        "organizedGroups": "Organized groups",
-        "months": {
-            "jan": "Jan",
-            "feb": "Feb",
-            "mar": "Mar",
-            "apr": "Apr",
-            "may": "May",
-            "jun": "Jun"
-        },
         "recentContactsDescription": "Recently added contacts to your database",
-        "newCount": "{{count}} New",
         "viewAll": "View all contacts",
-        "showingRecentContacts": "Showing {{count}} recent contacts",
-        "updatedRecently": "Updated recently",
         "categories": {
             "Work": "Work",
             "Personal": "Personal",
@@ -37,6 +20,7 @@
     },
     "dashboard": {
         "welcome": "Welcome back, {{name}}!",
+        "adminPanel": "ADMINISTRATION PANEL",
         "description": "Manage your contacts, track activity, and keep your contact database organized.",
         "totalContacts": "Total Contacts",
         "favorites": "Favorites",
@@ -45,12 +29,69 @@
         "contactActivity": "Contact Activity",
         "recentContacts": "Recent Contacts",
         "viewAll": "View all contacts",
-        "activityDescription": "New contacts added over the last six months"
+        "activityDescription": "New contacts added over the last six months",
+        "newCount": "{{count}} New",
+        "comparedToLastMonth": "Compared to last month",
+        "favoritePeople": "Your favorite people",
+        "addedThisMonth": "Added this month",
+        "organizedGroups": "Organized groups",
+        "addContact": "Add New Contact",
+        "showingRecentContacts": "Showing {{count}} recent contacts",
+        "updatedRecently": "Updated recently",
+        "months": {
+            "jan": "Jan",
+            "feb": "Feb",
+            "mar": "Mar",
+            "apr": "Apr",
+            "may": "May",
+            "jun": "Jun"
+        }
     },
     "header": {
         "dashboardDescription": "Welcome back! Here's your overview.",
         "contactsDescription": "Manage all your connections in one place.",
         "favoritesDescription": "Your most important connections.",
         "settingsDescription": "Manage your preferences."
+    },
+    "contacts": {
+        "title": "All Contacts",
+        "description": "Manage and organize all your contacts in one place.",
+        "addContact": "Add Contact",
+        "search": "Search by name, email or phone...",
+        "allCategories": "All Categories",
+        "categories": {
+            "Work": "Work",
+            "Personal": "Personal",
+            "Family": "Family"
+        },
+        "table": {
+            "contact": "Contact",
+            "email": "Email",
+            "phone": "Phone",
+            "category": "Category",
+            "actions": "Actions"
+        },
+        "noContacts": "No contacts found.",
+        "toggleFavorite": "Toggle favorite",
+        "edit": "Edit",
+        "delete": "Delete",
+        "showingContacts": "{{count}} contacts found"
+    },
+    "favorites": {
+        "title": "Favorite Contacts",
+        "description": "Your most important contacts, all in one place.",
+        "count": "{{count}} favorite contacts"
+    },
+    "settings": {
+        "title": "Settings",
+        "description": "Manage your preferences and account settings.",
+        "profile": "Profile Settings",
+        "profileDescription": "Manage your personal information and profile details.",
+        "appearance": "Appearance",
+        "appearanceDescription": "Customize the look and feel of Contactly.",
+        "language": "Language",
+        "languageDescription": "Choose your preferred application language.",
+        "account": "Account",
+        "accountDescription": "Manage your account and security preferences."
     }
 }
