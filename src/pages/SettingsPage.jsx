@@ -52,7 +52,7 @@ function SettingsPage() {
                 </p>
             </div>
 
-            <div className="grid gap-5 sm:grid-cols-2">
+            <div className="grid grid-cols-2 gap-3 sm:gap-5">
                 {sections.map((section) => {
                     const Icon = section.icon;
 
@@ -60,7 +60,7 @@ function SettingsPage() {
                         <button
                             key={section.id}
                             onClick={() => setActiveSection(section.id)}
-                            className={`rounded-2xl border p-6 text-left transition hover:-translate-y-1 hover:shadow-lg ${
+                            className={`rounded-2xl border p-3 sm:p-6 text-left transition hover:-translate-y-1 hover:shadow-lg ${
                                 activeSection === section.id
                                     ? "border-[#C77996] bg-[#F8E9EF]"
                                     : "border-[#EEEAF6] bg-white"
