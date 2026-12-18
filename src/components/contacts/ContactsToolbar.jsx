@@ -12,7 +12,7 @@ function ContactsToolbar({
     return (
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             {/* Search */}
-            <div className="flex w-full items-center gap-2 rounded-xl border border-[#EEEAF6] bg-white px-4 py-3 transition focus-within:border-[#A95778] focus-within:ring-4 focus-within:ring-[#A95778]/10 sm:max-w-md">
+            <div className="flex w-full items-center gap-2 rounded-xl border border-[#EEEAF6] bg-white px-4 py-3 transition focus-within:border-[#8973BB] focus-within:ring-4 focus-within:ring-[#8973BB]/10 sm:max-w-md">
                 <Search size={18} className="shrink-0 text-[#9993A8]" />
 
                 <input
@@ -34,7 +34,7 @@ function ContactsToolbar({
                 <select
                     value={selectedCategory}
                     onChange={(e) => onCategoryChange(e.target.value)}
-                    className="w-full cursor-pointer rounded-xl border border-[#EEEAF6] bg-white px-4 py-3 text-sm text-[#77718A] outline-none transition focus:border-[#A95778] sm:w-auto"
+                    className="w-full cursor-pointer rounded-xl border border-[#EEEAF6] bg-white px-4 py-3 text-sm text-[#77718A] outline-none transition focus:border-[#8973BB] sm:w-auto"
                 >
                     <option value="all">{t("contacts.allCategories")}</option>
                     <option value="Work">

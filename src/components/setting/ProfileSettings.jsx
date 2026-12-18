@@ -35,12 +35,12 @@ function ProfileSettings() {
     };
 
     const inputClass =
-        "w-full rounded-xl border border-[#EEEAF6] bg-white px-4 py-3 text-sm text-[#29243C] outline-none transition focus:border-[#C77996] focus:ring-4 focus:ring-[#C77996]/10";
+        "w-full rounded-xl border border-[#EEEAF6] bg-white px-4 py-3 text-sm text-[#29243C] outline-none transition focus:border-[#8973BB] focus:ring-4 focus:ring-[#8973BB]/10";
 
     return (
         <div className="rounded-3xl border border-[#EEEAF6] bg-white p-6 sm:p-8">
             <div className="mb-7 flex items-center gap-3">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#FCEAF1] text-[#C77996]">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#FCEAF1] text-[#8973BB]">
                     <UserRound size={22} />
                 </div>
 
@@ -100,7 +100,7 @@ function ProfileSettings() {
                 <div className="flex justify-end pt-2">
                     <button
                         type="submit"
-                        className="flex items-center gap-2 rounded-xl bg-[#C77996] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#A95778]"
+                        className="flex items-center gap-2 rounded-xl bg-[#8973BB] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#8973BB]"
                     >
                         <Save size={17} />
                         {t("settings.saveChanges")}

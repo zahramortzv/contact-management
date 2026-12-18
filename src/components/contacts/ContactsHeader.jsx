@@ -18,7 +18,7 @@ function ContactsHeader({ onAddContact }) {
 
             <button
                 onClick={onAddContact}
-                className="flex w-fit items-center gap-2 rounded-xl bg-[#A95778] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-[#A95778]/20 transition hover:bg-[#A95778]"
+                className="flex w-fit items-center gap-2 rounded-xl bg-[#8973BB] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-[#8973BB]/20 transition hover:bg-[#8973BB]"
             >
                 <UserPlus size={18} />
                 {t("contacts.addContact")}

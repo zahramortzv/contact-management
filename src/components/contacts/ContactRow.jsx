@@ -5,7 +5,7 @@ function ContactRow({ contact, onEdit, onDelete, onToggleFavorite }) {
     const { t } = useTranslation();
 
     const categoryStyles = {
-        Work: "bg-[#F0ECFF] text-[#A95778]",
+        Work: "bg-[#F0ECFF] text-[#8973BB]",
         Personal: "bg-[#FFF0F5] text-[#E879A9]",
         Family: "bg-[#EAF8F1] text-[#55A985]",
     };
@@ -79,7 +79,7 @@ function ContactRow({ contact, onEdit, onDelete, onToggleFavorite }) {
                         type="button"
                         onClick={() => onEdit(contact)}
                         aria-label={t("contacts.edit")}
-                        className="rounded-lg p-2 text-[#A95778] transition hover:bg-[#F0ECFF]"
+                        className="rounded-lg p-2 text-[#8973BB] transition hover:bg-[#F0ECFF]"
                     >
                         <Pencil size={17} />
                     </button>

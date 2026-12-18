@@ -19,8 +19,8 @@ function Sidebar({ isOpen, onClose }) {
     const linkClass = ({ isActive }) =>
         `group flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold transition-all duration-200 ${
             isActive
-                ? "bg-[#A95778] text-white shadow-lg shadow-[#A95778]/20"
-                : "text-[#77718A] hover:bg-[#F1EDFF] hover:text-[#A95778]"
+                ? "bg-[#8973BB] text-white shadow-lg shadow-[#8973BB]/20"
+                : "text-[#77718A] hover:bg-[#F1EDFF] hover:text-[#8973BB]"
         }`;
 
     return (
@@ -44,7 +44,7 @@ function Sidebar({ isOpen, onClose }) {
             {/* Logo */}
             <div className="mb-12 flex items-center justify-between px-2">
                 <h1 className="text-2xl font-extrabold tracking-tight text-[#29243C]">
-                    Contactly<span className="text-[#A95778]">.</span>
+                    Contactly<span className="text-[#8973BB]">.</span>
                 </h1>
 
                 <button

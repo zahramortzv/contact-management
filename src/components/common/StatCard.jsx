@@ -11,8 +11,8 @@ const iconMap = {
 const colorMap = {
     purple: {
         background: "bg-[#EAE3FF]",
-        icon: "bg-[#D9CBFF] text-[#A95778]",
-        change: "text-[#A95778]",
+        icon: "bg-[#D9CBFF] text-[#8973BB]",
+        change: "text-[#8973BB]",
     },
     pink: {
         background: "bg-[#FFE6DF]",

@@ -7,7 +7,7 @@ function AccountSettings() {
     return (
         <section className="rounded-2xl border border-[#F1E4EA] bg-white p-6 shadow-sm">
             <div className="mb-6 flex items-center gap-3">
-                <div className="rounded-xl bg-[#F8E9EF] p-3 text-[#713D53]">
+                <div className="rounded-xl bg-[#F0EBF8] p-3 text-[#713D53]">
                     <ShieldCheck size={22} />
                 </div>
 
@@ -22,7 +22,7 @@ function AccountSettings() {
                 </div>
             </div>
 
-            <div className="flex items-start gap-3 rounded-xl bg-[#F8E9EF] p-4">
+            <div className="flex items-start gap-3 rounded-xl bg-[#F0EBF8] p-4">
                 <LockKeyhole
                     size={20}
                     className="mt-1 shrink-0 text-[#713D53]"

@@ -8,7 +8,7 @@ function LanguageSettings() {
     return (
         <section className="rounded-2xl  border border-[#F1E4EA] bg-white p-6 shadow-sm">
             <div className="mb-6 flex items-center gap-3 ">
-                <div className="rounded-xl bg-[#F8E9EF] p-3 text-[#713D53]">
+                <div className="rounded-xl bg-[#F0EBF8] p-3 text-[#713D53]">
                     <Languages size={22} />
                 </div>
 

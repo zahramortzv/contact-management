@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 function WelcomeSection() {
     const { t } = useTranslation();
     return (
-        <section className="relative overflow-hidden rounded-3xl bg-[#A95778] p-6 text-white sm:p-8">
+        <section className="relative overflow-hidden rounded-3xl bg-[#8973BB] p-6 text-white sm:p-8">
             {/* Decorative circles */}
             <div className="absolute -right-10 -top-16 h-48 w-48 rounded-full bg-white/10" />
             <div className="absolute -bottom-20 right-28 h-40 w-40 rounded-full bg-[#FF8066]/30" />
@@ -25,7 +25,7 @@ function WelcomeSection() {
                     </p>
                 </div>
 
-                <button className="flex w-fit items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-[#A95778] shadow-lg transition hover:-translate-y-1 hover:shadow-xl">
+                <button className="flex w-fit items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-[#8973BB] shadow-lg transition hover:-translate-y-1 hover:shadow-xl">
                     <Plus size={18} />
                     {t("dashboard.addContact")}
                 </button>

@@ -16,8 +16,8 @@ function LanguageSwitcher() {
                 onClick={() => changeLanguage("en")}
                 className={`rounded-lg px-3 py-2 text-xs font-bold transition ${
                     i18n.language === "en"
-                        ? "bg-white text-[#A95778] shadow-sm"
-                        : "text-[#77718A] hover:text-[#A95778]"
+                        ? "bg-white text-[#8973BB] shadow-sm"
+                        : "text-[#77718A] hover:text-[#8973BB]"
                 }`}
             >
                 EN
@@ -27,8 +27,8 @@ function LanguageSwitcher() {
                 onClick={() => changeLanguage("fa")}
                 className={`rounded-lg px-3 py-2 text-xs font-bold transition ${
                     i18n.language === "fa"
-                        ? "bg-white text-[#A95778] shadow-sm"
-                        : "text-[#77718A] hover:text-[#A95778]"
+                        ? "bg-white text-[#8973BB] shadow-sm"
+                        : "text-[#77718A] hover:text-[#8973BB]"
                 }`}
             >
                 FA

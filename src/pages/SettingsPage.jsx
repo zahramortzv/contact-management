@@ -15,7 +15,7 @@ function SettingsPage() {
             title: t("settings.profile"),
             description: t("settings.profileDescription"),
             icon: UserRound,
-            color: "bg-[#FCEAF1] text-[#C77996]",
+            color: "bg-[#FCEAF1] text-[#8973BB]",
         },
         {
             id: "appearance",
@@ -62,7 +62,7 @@ function SettingsPage() {
                             onClick={() => setActiveSection(section.id)}
                             className={`rounded-2xl border p-3 sm:p-6 text-left transition hover:-translate-y-1 hover:shadow-lg ${
                                 activeSection === section.id
-                                    ? "border-[#C77996] bg-[#F8E9EF]"
+                                    ? "border-[#8973BB] bg-[#F0EBF8]"
                                     : "border-[#EEEAF6] bg-white"
                             }`}
                         >

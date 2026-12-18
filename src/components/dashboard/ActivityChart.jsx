@@ -18,7 +18,7 @@ function CustomTooltip({ active, payload, label }) {
             <div className="rounded-2xl border border-[#EEEAF6] bg-white px-4 py-3 shadow-xl shadow-[#29243C]/10">
                 <p className="text-xs font-semibold text-[#9993A8]">{label}</p>
 
-                <p className="mt-1 text-lg font-extrabold text-[#A95778]">
+                <p className="mt-1 text-lg font-extrabold text-[#8973BB]">
                     {payload[0].value}
                     <span className="ml-1 text-xs font-medium text-[#77718A]">
                         {t("dashboard.newContacts")}
@@ -61,12 +61,12 @@ function ActivityChart() {
                             >
                                 <stop
                                     offset="0%"
-                                    stopColor="#A95778"
+                                    stopColor="#8973BB"
                                     stopOpacity={0.3}
                                 />
                                 <stop
                                     offset="100%"
-                                    stopColor="#A95778"
+                                    stopColor="#8973BB"
                                     stopOpacity={0}
                                 />
                             </linearGradient>
@@ -107,19 +107,19 @@ function ActivityChart() {
                         <Area
                             dot={{
                                 r: 4,
-                                fill: "#A95778",
+                                fill: "#8973BB",
                                 strokeWidth: 2,
                                 stroke: "#FFFFFF",
                             }}
                             activeDot={{
                                 r: 7,
-                                fill: "#A95778",
+                                fill: "#8973BB",
                                 stroke: "#FFFFFF",
                                 strokeWidth: 3,
                             }}
                             type="monotone"
                             dataKey="contacts"
-                            stroke="#A95778"
+                            stroke="#8973BB"
                             strokeWidth={3}
                             fill="url(#activityGradient)"
                         />
