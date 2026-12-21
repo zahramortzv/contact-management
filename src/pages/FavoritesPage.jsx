@@ -1,17 +1,21 @@
 import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
-
-import contactsData from "../data/contacts";
-
+import { useSelector, useDispatch } from "react-redux";
+import { toggleFavorite } from "../redux/features/contacts/contactsSlice";
 import ContactsTable from "../components/contacts/ContactsTable";
 
 function FavoritesPage() {
     const { t } = useTranslation();
+    const contacts = useSelector((state) => state.contacts.contacts);
+    const dispatch = useDispatch();
 
     const favoriteContacts = useMemo(() => {
-        return contactsData.filter((contact) => contact.isFavorite);
-    }, []);
+        return contacts.filter((contact) => contact.isFavorite);
+    }, [contacts]);
 
+    const handleToggleFavorite = (id) => {
+        dispatch(toggleFavorite(id));
+    };
     return (
         <div className="space-y-7">
             <div>
@@ -35,7 +39,7 @@ function FavoritesPage() {
                     contacts={favoriteContacts}
                     onEdit={() => {}}
                     onDelete={() => {}}
-                    onToggleFavorite={() => {}}
+                    onToggleFavorite={handleToggleFavorite}
                 />
             </div>
         </div>

@@ -86,7 +86,7 @@ function ContactRow({ contact, onEdit, onDelete, onToggleFavorite }) {
 
                     <button
                         type="button"
-                        onClick={() => onDelete(contact)}
+                        onClick={() => onDelete(contact.id)}
                         aria-label={t("contacts.delete")}
                         className="rounded-lg p-2 text-[#F07878] transition hover:bg-[#FFF0F0]"
                     >

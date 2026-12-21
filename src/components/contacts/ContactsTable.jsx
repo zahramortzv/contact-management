@@ -1,7 +1,14 @@
 import { useTranslation } from "react-i18next";
 import ContactRow from "./ContactRow";
+import { Users, UserPlus } from "lucide-react";
 
-function ContactsTable({ contacts, onEdit, onDelete, onToggleFavorite }) {
+function ContactsTable({
+    contacts,
+    onEdit,
+    onDelete,
+    onToggleFavorite,
+    onAddContact,
+}) {
     const { t } = useTranslation();
 
     return (
@@ -47,13 +54,29 @@ function ContactsTable({ contacts, onEdit, onDelete, onToggleFavorite }) {
                             ))
                         ) : (
                             <tr>
-                                <td
-                                    colSpan={5}
-                                    className="px-6 py-16 text-center"
-                                >
-                                    <p className="text-sm font-semibold text-[#77718A]">
-                                        {t("contacts.noContacts")}
-                                    </p>
+                                <td colSpan={5} className="px-6 py-16">
+                                    <div className="flex flex-col items-center text-center">
+                                        <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-[#F0EBF8] text-[#8973BB]">
+                                            <Users size={30} />
+                                        </div>
+
+                                        <h3 className="mt-5 text-base font-bold text-[#29243C]">
+                                            {t("contacts.emptyTitle")}
+                                        </h3>
+
+                                        <p className="mt-2 max-w-sm text-sm leading-6 text-[#9993A8]">
+                                            {t("contacts.emptyDescription")}
+                                        </p>
+
+                                        <button
+                                            type="button"
+                                            onClick={onAddContact}
+                                            className="mt-5 flex items-center gap-2 rounded-xl bg-[#A995D5] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#8973BB]"
+                                        >
+                                            <UserPlus size={18} />
+                                            {t("contacts.addFirstContact")}
+                                        </button>
+                                    </div>
                                 </td>
                             </tr>
                         )}

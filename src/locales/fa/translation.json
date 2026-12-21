@@ -7,7 +7,8 @@
         "administrator": "مدیر سیستم",
         "search": "جستجوی مخاطبین...",
         "language": "زبان",
-        "mainMenu": "منوی اصلی"
+        "mainMenu": "منوی اصلی",
+        "cancel": "انصراف"
     },
     "dashboard": {
         "welcome": "{{name}}، خوش آمدی!",
@@ -56,6 +57,37 @@
         "addContact": "افزودن مخاطب",
         "search": "جست‌وجو بر اساس نام، ایمیل یا شماره تلفن...",
         "allCategories": "همه دسته‌بندی‌ها",
+        "deleteModal": {
+            "title": "حذف مخاطب؟",
+            "message": "آیا مطمئن هستید که می‌خواهید مخاطب {{name}} را حذف کنید؟ این عملیات قابل بازگشت نیست.",
+            "confirm": "حذف مخاطب"
+        },
+        "emptyTitle": "هنوز مخاطبی ندارید",
+        "emptyDescription": "با اضافه کردن اولین مخاطب، فهرست مخاطبین خود را بسازید.",
+        "addFirstContact": "افزودن اولین مخاطب",
+        "form": {
+            "addTitle": "افزودن مخاطب جدید",
+            "editTitle": "ویرایش مخاطب",
+            "description": "اطلاعات مخاطب را وارد کنید.",
+            "name": "نام و نام خانوادگی",
+            "namePlaceholder": "نام کامل را وارد کنید",
+            "nameError": "وارد کردن نام الزامی است",
+            "email": "ایمیل",
+            "emailPlaceholder": "آدرس ایمیل را وارد کنید",
+            "emailError": "یک آدرس ایمیل معتبر وارد کنید",
+            "phone": "شماره تلفن",
+            "phonePlaceholder": "شماره تلفن را وارد کنید",
+            "phoneError": "وارد کردن شماره تلفن الزامی است",
+            "company": "شرکت",
+            "companyPlaceholder": "نام شرکت را وارد کنید",
+            "category": "دسته‌بندی",
+            "work": "کاری",
+            "personal": "شخصی",
+            "family": "خانوادگی",
+            "cancel": "لغو",
+            "add": "افزودن مخاطب",
+            "save": "ذخیره تغییرات"
+        },
         "categories": {
             "Work": "کاری",
             "Personal": "شخصی",
