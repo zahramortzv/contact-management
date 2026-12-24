@@ -13,6 +13,7 @@
     "@hookform/resolvers": "^7.0.16",
     "@reduxjs/toolkit": "^2.16.0",
     "@tailwindcss/vite": "^4.3.5",
+    "axios": "^1.23.0",
     "i18next": "^27.2.13",
     "lucide-react": "^1.91.0",
     "react": "^19.3.1",
