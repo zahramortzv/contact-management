@@ -5,7 +5,12 @@ import { useTranslation } from "react-i18next";
 import { X } from "lucide-react";
 import { useEffect } from "react";
 
-function ContactForm({ onSubmit, onCancel, initialData }) {
+function ContactForm({
+    onSubmit,
+    onCancel,
+    initialData,
+    isSubmitting = false,
+}) {
     const { t, i18n } = useTranslation();
     const isRTL = i18n.language === "fa";
 
@@ -78,7 +83,8 @@ function ContactForm({ onSubmit, onCancel, initialData }) {
                     <button
                         type="button"
                         onClick={onCancel}
-                        className="rounded-lg p-2 text-gray-500 hover:bg-gray-100"
+                        disabled={isSubmitting}
+                        className="rounded-lg p-2 text-gray-500 hover:bg-gray-100 disabled:opacity-50"
                     >
                         <X size={20} />
                     </button>
@@ -89,13 +95,11 @@ function ContactForm({ onSubmit, onCancel, initialData }) {
                         <label className="mb-1.5 block text-sm font-medium text-gray-700">
                             {t("contacts.form.name")}
                         </label>
-
                         <input
                             {...register("name")}
                             placeholder={t("contacts.form.namePlaceholder")}
                             className={inputClass}
                         />
-
                         {errors.name && (
                             <p className="mt-1 text-xs text-red-500">
                                 {errors.name.message}
@@ -107,14 +111,12 @@ function ContactForm({ onSubmit, onCancel, initialData }) {
                         <label className="mb-1.5 block text-sm font-medium text-gray-700">
                             {t("contacts.form.email")}
                         </label>
-
                         <input
                             {...register("email")}
                             type="email"
                             placeholder={t("contacts.form.emailPlaceholder")}
                             className={inputClass}
                         />
-
                         {errors.email && (
                             <p className="mt-1 text-xs text-red-500">
                                 {errors.email.message}
@@ -126,13 +128,11 @@ function ContactForm({ onSubmit, onCancel, initialData }) {
                         <label className="mb-1.5 block text-sm font-medium text-gray-700">
                             {t("contacts.form.phone")}
                         </label>
-
                         <input
                             {...register("phone")}
                             placeholder={t("contacts.form.phonePlaceholder")}
                             className={inputClass}
                         />
-
                         {errors.phone && (
                             <p className="mt-1 text-xs text-red-500">
                                 {errors.phone.message}
@@ -144,7 +144,6 @@ function ContactForm({ onSubmit, onCancel, initialData }) {
                         <label className="mb-1.5 block text-sm font-medium text-gray-700">
                             {t("contacts.form.company")}
                         </label>
-
                         <input
                             {...register("company")}
                             placeholder={t("contacts.form.companyPlaceholder")}
@@ -156,7 +155,6 @@ function ContactForm({ onSubmit, onCancel, initialData }) {
                         <label className="mb-1.5 block text-sm font-medium text-gray-700">
                             {t("contacts.form.category")}
                         </label>
-
                         <select
                             {...register("category")}
                             className={inputClass}
@@ -177,18 +175,22 @@ function ContactForm({ onSubmit, onCancel, initialData }) {
                         <button
                             type="button"
                             onClick={onCancel}
-                            className="rounded-xl border border-gray-200 bg-white px-5 py-2.5 text-sm font-medium text-gray-600 transition hover:bg-gray-100"
+                            disabled={isSubmitting}
+                            className="rounded-xl border border-gray-200 bg-white px-5 py-2.5 text-sm font-medium text-gray-600 transition hover:bg-gray-100 disabled:cursor-not-allowed disabled:opacity-50"
                         >
                             {t("common.cancel")}
                         </button>
 
                         <button
                             type="submit"
-                            className="rounded-xl bg-[#A995D5] px-5 py-2.5 text-sm font-medium text-white transition hover:bg-[#8973BB]"
+                            disabled={isSubmitting}
+                            className="rounded-xl bg-[#A995D5] px-5 py-2.5 text-sm font-medium text-white transition hover:bg-[#8973BB] disabled:cursor-not-allowed disabled:opacity-60"
                         >
-                            {initialData
-                                ? t("contacts.form.save")
-                                : t("contacts.form.add")}
+                            {isSubmitting
+                                ? t("common.loading")
+                                : initialData
+                                  ? t("contacts.form.save")
+                                  : t("contacts.form.add")}
                         </button>
                     </div>
                 </form>

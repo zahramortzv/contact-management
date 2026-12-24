@@ -1,7 +1,13 @@
 import { Star, Pencil, Trash2 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
-function ContactRow({ contact, onEdit, onDelete, onToggleFavorite }) {
+function ContactRow({
+    contact,
+    onEdit,
+    onDelete,
+    onToggleFavorite,
+    showActions = true,
+}) {
     const { t } = useTranslation();
 
     const categoryStyles = {
@@ -12,7 +18,6 @@ function ContactRow({ contact, onEdit, onDelete, onToggleFavorite }) {
 
     return (
         <tr className="transition hover:bg-[#FAF9FE]">
-            {/* Contact */}
             <td className="px-6 py-4">
                 <div className="flex items-center gap-3">
                     <img
@@ -32,17 +37,14 @@ function ContactRow({ contact, onEdit, onDelete, onToggleFavorite }) {
                 </div>
             </td>
 
-            {/* Email */}
             <td className="px-6 py-4 text-sm text-[#77718A]">
                 {contact.email}
             </td>
 
-            {/* Phone */}
             <td className="px-6 py-4 text-sm text-[#77718A]">
                 {contact.phone}
             </td>
 
-            {/* Category */}
             <td className="px-6 py-4">
                 <span
                     className={`rounded-full px-3 py-1.5 text-xs font-semibold ${
@@ -56,7 +58,6 @@ function ContactRow({ contact, onEdit, onDelete, onToggleFavorite }) {
                 </span>
             </td>
 
-            {/* Actions */}
             <td className="px-6 py-4">
                 <div className="flex items-center justify-center gap-2">
                     <button
@@ -75,23 +76,27 @@ function ContactRow({ contact, onEdit, onDelete, onToggleFavorite }) {
                         />
                     </button>
 
-                    <button
-                        type="button"
-                        onClick={() => onEdit(contact)}
-                        aria-label={t("contacts.edit")}
-                        className="rounded-lg p-2 text-[#8973BB] transition hover:bg-[#F0ECFF]"
-                    >
-                        <Pencil size={17} />
-                    </button>
+                    {showActions && (
+                        <>
+                            <button
+                                type="button"
+                                onClick={() => onEdit(contact)}
+                                aria-label={t("contacts.edit")}
+                                className="rounded-lg p-2 text-[#8973BB] transition hover:bg-[#F0ECFF]"
+                            >
+                                <Pencil size={17} />
+                            </button>
 
-                    <button
-                        type="button"
-                        onClick={() => onDelete(contact.id)}
-                        aria-label={t("contacts.delete")}
-                        className="rounded-lg p-2 text-[#F07878] transition hover:bg-[#FFF0F0]"
-                    >
-                        <Trash2 size={17} />
-                    </button>
+                            <button
+                                type="button"
+                                onClick={() => onDelete(contact.id)}
+                                aria-label={t("contacts.delete")}
+                                className="rounded-lg p-2 text-[#F07878] transition hover:bg-[#FFF0F0]"
+                            >
+                                <Trash2 size={17} />
+                            </button>
+                        </>
+                    )}
                 </div>
             </td>
         </tr>

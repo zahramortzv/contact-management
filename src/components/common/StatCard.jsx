@@ -46,12 +46,14 @@ function StatCard({ stat }) {
                     {Icon && <Icon size={21} strokeWidth={2} />}
                 </div>
 
-                <span
-                    className={`flex items-center gap-1 rounded-full bg-white/70 px-2.5 py-1 text-xs font-bold ${colors.change}`}
-                >
-                    <TrendingUp size={13} />
-                    {stat.change}
-                </span>
+                {stat.change && (
+                    <span
+                        className={`flex items-center gap-1 rounded-full bg-white/70 px-2.5 py-1 text-xs font-bold ${colors.change}`}
+                    >
+                        <TrendingUp size={13} />
+                        {stat.change}
+                    </span>
+                )}
             </div>
 
             <div className="mt-6">

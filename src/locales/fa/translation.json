@@ -8,7 +8,8 @@
         "search": "جستجوی مخاطبین...",
         "language": "زبان",
         "mainMenu": "منوی اصلی",
-        "cancel": "انصراف"
+        "cancel": "انصراف",
+        "loading": "در حال ذخیره..."
     },
     "dashboard": {
         "welcome": "{{name}}، خوش آمدی!",
@@ -29,6 +30,12 @@
         "organizedGroups": "گروه‌های سازمان‌دهی‌شده",
         "showingRecentContacts": "نمایش {{count}} مخاطب اخیر",
         "updatedRecently": "به‌روزرسانی اخیر",
+        "totalContactsDescription": "تعداد کل مخاطبین ثبت‌شده",
+        "favoritesDescription": "مخاطبین موردعلاقه شما",
+        "workContacts": "مخاطبین کاری",
+        "workContactsDescription": "مخاطبین دسته‌بندی‌شده در بخش کاری",
+        "personalContacts": "مخاطبین شخصی",
+        "personalContactsDescription": "مخاطبین دسته‌بندی‌شده در بخش شخصی",
         "months": {
             "jan": "فروردین",
             "feb": "اردیبهشت",
@@ -57,6 +64,9 @@
         "addContact": "افزودن مخاطب",
         "search": "جست‌وجو بر اساس نام، ایمیل یا شماره تلفن...",
         "allCategories": "همه دسته‌بندی‌ها",
+        "loading": "در حال دریافت مخاطبین...",
+        "loadError": "دریافت مخاطبین با خطا مواجه شد.",
+        "tryAgain": "تلاش مجدد",
         "deleteModal": {
             "title": "حذف مخاطب؟",
             "message": "آیا مطمئن هستید که می‌خواهید مخاطب {{name}} را حذف کنید؟ این عملیات قابل بازگشت نیست.",

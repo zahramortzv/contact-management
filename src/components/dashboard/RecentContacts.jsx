@@ -1,16 +1,28 @@
+import { useEffect } from "react";
+import { useDispatch, useSelector } from "react-redux";
 import { ArrowUpRight, Mail, Phone, Users } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { recentContacts } from "../../data/mockData";
 
-const categoryStyles = {
-    Work: "bg-[#EEE9FF] text-[#8973BB]",
-    Personal: "bg-[#FFE9E2] text-[#EF806C]",
-    Family: "bg-[#E1F5E9] text-[#419B70]",
-};
+import { fetchContacts } from "../../redux/features/contacts/contactsSlice";
+import ErrorAlert from "../common/ErrorAlert";
 
 function RecentContacts() {
     const { t } = useTranslation();
+    const dispatch = useDispatch();
+
+    const contacts = useSelector((state) => state.contacts.contacts);
+    const loading = useSelector((state) => state.contacts.loading);
+    const error = useSelector((state) => state.contacts.error);
+
+    useEffect(() => {
+        if (contacts.length === 0 && !loading && !error) {
+            dispatch(fetchContacts());
+        }
+    }, [dispatch, contacts.length, loading, error]);
+
+    // Display the first five contacts
+    const recentContacts = contacts.slice(0, 5);
 
     return (
         <section className="overflow-hidden rounded-3xl border border-[#EEEAF6] bg-white shadow-sm shadow-[#29243C]/[0.03]">
@@ -45,48 +57,71 @@ function RecentContacts() {
 
             {/* Contacts List */}
             <div className="divide-y divide-[#F3F0F7]">
-                {recentContacts.map((contact) => (
-                    <article
-                        key={contact.id}
-                        className="group flex flex-col gap-3 px-5 py-4 transition-colors duration-200 hover:bg-[#FAF9FE] sm:flex-row sm:items-center sm:justify-between sm:px-6"
-                    >
-                        {/* Contact Information */}
-                        <div className="flex min-w-0 items-center gap-3">
-                            <div className="relative shrink-0">
-                                <img
-                                    src={contact.avatar}
-                                    alt={contact.name}
-                                    className="h-12 w-12 rounded-2xl object-cover ring-2 ring-white shadow-sm"
-                                />
+                {loading ? (
+                    <div className="py-12 text-center text-sm text-[#9993A8]">
+                        {t("contacts.loading")}
+                    </div>
+                ) : error ? (
+                    <div className="space-y-3 px-5 py-8">
+                        <ErrorAlert
+                            message={error || t("contacts.loadError")}
+                        />
 
-                                <span className="absolute -bottom-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full border-2 border-white bg-[#A8E1C5]">
-                                    <span className="h-1.5 w-1.5 rounded-full bg-[#419B70]" />
-                                </span>
-                            </div>
+                        <button
+                            onClick={() => dispatch(fetchContacts())}
+                            className="text-sm font-semibold text-[#D99FB4] hover:underline"
+                        >
+                            {t("contacts.tryAgain")}
+                        </button>
+                    </div>
+                ) : recentContacts.length === 0 ? (
+                    <div className="py-12 text-center text-sm text-[#9993A8]">
+                        {t("contacts.emptyTitle")}
+                    </div>
+                ) : (
+                    recentContacts.map((contact) => (
+                        <article
+                            key={contact.id}
+                            className="group flex flex-col gap-3 px-5 py-4 transition-colors duration-200 hover:bg-[#FAF9FE] sm:flex-row sm:items-center sm:justify-between sm:px-6"
+                        >
+                            {/* Contact Information */}
+                            <div className="flex min-w-0 items-center gap-3">
+                                <div className="relative shrink-0">
+                                    <img
+                                        src={contact.avatar}
+                                        alt={contact.name}
+                                        className="h-12 w-12 rounded-2xl object-cover ring-2 ring-white shadow-sm"
+                                    />
 
-                            <div className="min-w-0">
-                                <h3 className="truncate text-sm font-bold text-[#29243C] transition-colors group-hover:text-[#8973BB]">
-                                    {contact.name}
-                                </h3>
-
-                                <div className="mt-1 flex min-w-0 items-center gap-1.5 text-xs text-[#9993A8]">
-                                    <Mail size={13} className="shrink-0" />
-                                    <span className="truncate">
-                                        {contact.email}
+                                    <span className="absolute -bottom-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full border-2 border-white bg-[#A8E1C5]">
+                                        <span className="h-1.5 w-1.5 rounded-full bg-[#419B70]" />
                                     </span>
                                 </div>
-                            </div>
-                        </div>
 
-                        {/* Contact Details */}
-                        <div className="flex flex-wrap items-center justify-between gap-3 pl-[60px] sm:justify-end sm:pl-0">
-                            <div className="flex items-center gap-1.5 text-xs text-[#77718A]">
-                                <Phone size={14} className="shrink-0" />
-                                <span>{contact.phone}</span>
+                                <div className="min-w-0">
+                                    <h3 className="truncate text-sm font-bold text-[#29243C] transition-colors group-hover:text-[#8973BB]">
+                                        {contact.name}
+                                    </h3>
+
+                                    <div className="mt-1 flex min-w-0 items-center gap-1.5 text-xs text-[#9993A8]">
+                                        <Mail size={13} className="shrink-0" />
+                                        <span className="truncate">
+                                            {contact.email}
+                                        </span>
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                    </article>
-                ))}
+
+                            {/* Contact Details */}
+                            <div className="flex flex-wrap items-center justify-between gap-3 pl-[60px] sm:justify-end sm:pl-0">
+                                <div className="flex items-center gap-1.5 text-xs text-[#77718A]">
+                                    <Phone size={14} className="shrink-0" />
+                                    <span>{contact.phone}</span>
+                                </div>
+                            </div>
+                        </article>
+                    ))
+                )}
             </div>
 
             {/* Footer */}
